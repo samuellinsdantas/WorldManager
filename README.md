@@ -46,4 +46,4 @@ O projeto segue uma arquitetura em camadas para separação de responsabilidades
 
 ## Desenvolvedor
 **Samuel Lins**
-- [GitHub](https://github.com/samuellins)
+- [GitHub](https://github.com/samuellinsdantas)
