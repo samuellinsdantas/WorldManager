@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>{{ 'Editar' if person else 'Adicionar' }} Pessoa</h1>
+
+<div class="form-card">
+    <form method="POST">
+        <div class="form-group">
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="name" value="{{ person.name if person else '' }}" required>
+        </div>
+        <div class="form-group">
+            <label for="age">Idade</label>
+            <input type="number" id="age" name="age" value="{{ person.age if person else '' }}" required>
+        </div>
+        <div class="form-group">
+            <label for="occupation">Ocupação</label>
+            <input type="text" id="occupation" name="occupation" value="{{ person.occupation if person else '' }}"
+                required>
+        </div>
+        <div class="form-group">
+            <label for="country_id">País</label>
+            <select id="country_id" name="country_id" required>
+                <option value="">Selecione um País</option>
+                {% for country in countries %}
+                <option value="{{ country.id }}" {{ 'selected' if person and person.country_id==country.id else '' }}>
+                    {{ country.name }}
+                </option>
+                {% endfor %}
+            </select>
+        </div>
+        <div style="display: flex; gap: 1rem; margin-top: 2rem;">
+            <button type="submit" class="btn">Salvar</button>
+            <a href="{{ url_for('people.index') }}" class="btn btn-danger">Cancelar</a>
+        </div>
+    </form>
+</div>
+{% endblock %}

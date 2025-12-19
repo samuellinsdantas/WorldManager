@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="hero">
+    <h1>Bem-vindo ao WorldManager</h1>
+    <p>A plataforma definitiva para gerenciar países, economias e populações com facilidade e elegância.</p>
+    <div class="hero-actions">
+        <a href="{{ url_for('countries.index') }}" class="btn">Explorar Países</a>
+        <a href="{{ url_for('people.index') }}" class="btn btn-secondary"
+            style="background: white; color: var(--primary-color); border: 1px solid var(--primary-color); margin-left: 1rem;">Ver
+            Pessoas</a>
+    </div>
+</section>
+
+<div class="features-section">
+    <div class="features-grid">
+        <div class="feature-item">
+            <div class="feature-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10" />
+                    <line x1="2" y1="12" x2="22" y2="12" />
+                    <path
+                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                </svg>
+            </div>
+            <h3>Gestão de Países</h3>
+            <p>Acompanhe o PIB e a população de nações ao redor do mundo em tempo real.</p>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+            </div>
+            <h3>Relacionamentos</h3>
+            <p>Conecte pessoas aos seus países de origem e veja a população crescer automaticamente.</p>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="2" width="20" height="8" rx="2" ry="2" />
+                    <rect x="2" y="14" width="20" height="8" rx="2" ry="2" />
+                    <line x1="6" y1="6" x2="6.01" y2="6" />
+                    <line x1="6" y1="18" x2="6.01" y2="18" />
+                </svg>
+            </div>
+            <h3>Arquitetura Robusta</h3>
+            <p>Desenvolvido com os padrões Repository e Service para máxima escalabilidade.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

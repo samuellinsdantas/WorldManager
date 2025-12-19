@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Sobre o Desenvolvedor</h1>
+
+<div class="profile-card">
+    <img src="{{ url_for('static', filename='developer_photo.png') }}" alt="Samuel Lins" class="profile-img">
+    <div class="profile-info">
+        <h2>Samuel Lins</h2>
+        <p>Samuel Lins é um entusiasta de Geografia, com grande interesse por eventos sísmicos e pelos fenômenos
+            naturais que moldam o planeta. Fascinado por bandeiras, países e suas particularidades, ele gosta de
+            explorar as diferenças culturais, políticas e territoriais ao redor do mundo. Além disso, dedica-se ao
+            estudo de História, apreciando tanto os acontecimentos históricos em si quanto teorias e interpretações que
+            ajudam a compreender melhor o passado e suas influências no presente. Seu interesse por essas áreas reflete
+            uma curiosidade constante em entender o mundo de forma ampla, crítica e interconectada.</p>
+        <p>Este projeto foi desenvolvido como parte de um desafio técnico para demonstrar habilidades em CRUD,
+            relacionamentos de banco de dados e padrões de design.</p>
+        <a href="https://github.com/samuellinsdantas" target="_blank" class="btn">Ver Perfil no GitHub</a>
+    </div>
+</div>
+{% endblock %}
